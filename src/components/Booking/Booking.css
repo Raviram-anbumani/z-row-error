@@ -1,0 +1,395 @@
+.booking-section {
+
+    padding: 70px 6%;
+    scroll-margin-top: 100px;
+    background:
+    linear-gradient(
+        180deg,
+        #050505,
+        #0a0a0a
+    );
+}
+
+.booking-container {
+
+    max-width: 1400px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 80px;
+
+    align-items: center;
+}
+
+.booking-tag {
+
+    color: var(--primary);
+
+    font-size: .85rem;
+
+    letter-spacing: 4px;
+
+    font-weight: 700;
+}
+
+.booking-info h2 {
+
+    margin-top: 20px;
+
+    font-size: 4rem;
+
+    line-height: 1.1;
+}
+
+.booking-info p {
+
+    margin-top: 25px;
+
+    color: #bdbdbd;
+
+    line-height: 1.9;
+}
+
+.contact-list {
+
+    margin-top: 40px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 22px;
+}
+
+.contact-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    font-size: 1rem;
+
+    color: white;
+}
+
+.contact-item svg {
+
+    color: var(--primary);
+
+    font-size: 1.1rem;
+}
+
+.booking-form-card {
+
+    background:
+    rgba(255,255,255,.03);
+
+    border:
+    1px solid rgba(255,255,255,.08);
+
+    border-radius: 30px;
+
+    padding: 40px;
+
+    backdrop-filter: blur(20px);
+}
+
+.input-group {
+
+    margin-bottom: 20px;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+
+    width: 100%;
+
+    padding: 18px 20px;
+
+    background:
+    rgba(255,255,255,.04);
+
+    border:
+    1px solid rgba(255,255,255,.08);
+
+    border-radius: 14px;
+
+    color: white;
+
+    font-size: .95rem;
+
+    outline: none;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus {
+
+    border-color:
+    rgba(255,75,75,.5);
+}
+
+.booking-btn {
+
+    width: 100%;
+
+    border: none;
+
+    padding: 18px;
+
+    border-radius: 999px;
+
+    background: var(--primary);
+
+    color: white;
+
+    font-size: 1rem;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: .3s ease;
+}
+
+.booking-btn:hover {
+
+    transform:
+    translateY(-3px);
+
+    box-shadow:
+    0 0 25px rgba(255,75,75,.45);
+}
+
+@media(max-width:950px){
+
+    .booking-container {
+
+        grid-template-columns: 1fr;
+
+        gap: 50px;
+    }
+
+    .booking-info h2 {
+
+        font-size: 2.5rem;
+    }
+
+    .booking-form-card {
+
+        padding: 25px;
+    }
+}
+.select__control {
+
+    background: rgba(255,255,255,.04) !important;
+
+    border: 1px solid rgba(255,255,255,.08) !important;
+
+    min-height: 58px !important;
+
+    border-radius: 14px !important;
+
+    box-shadow: none !important;
+}
+
+.select__control:hover {
+
+    border-color:
+    rgba(255,75,75,.4) !important;
+}
+
+.select__menu {
+
+    background: #111 !important;
+
+    border-radius: 14px !important;
+
+    overflow: hidden;
+}
+
+.select__option {
+
+    background: #111 !important;
+
+    color: white !important;
+
+    padding: 14px !important;
+
+    cursor: pointer;
+}
+
+.select__option:hover {
+
+    background:
+    rgba(255,75,75,.2) !important;
+}
+
+.select__option--is-selected {
+
+    background:
+    rgba(255,75,75,.6) !important;
+}
+
+.select__single-value {
+
+    color: white !important;
+}
+
+.select__placeholder {
+
+    color: #888 !important;
+}
+
+.select__input-container {
+
+    color: white !important;
+}
+
+.select__indicator {
+
+    color: #aaa !important;
+}
+
+.select__indicator:hover {
+
+    color: white !important;
+}
+
+.select__menu-list::-webkit-scrollbar {
+
+    width: 6px;
+}
+
+.select__menu-list::-webkit-scrollbar-thumb {
+
+    background: var(--primary);
+
+    border-radius: 20px;
+}
+/* DATE PICKER INPUT */
+
+.custom-datepicker {
+
+    width: 100%;
+
+    padding: 18px 20px;
+
+    background:
+    rgba(255,255,255,.04);
+
+    border:
+    1px solid rgba(255,255,255,.08);
+
+    border-radius: 14px;
+
+    color: white;
+
+    font-size: .95rem;
+
+    outline: none;
+}
+
+.custom-datepicker:focus {
+
+    border-color:
+    rgba(255,75,75,.5);
+}
+.react-datepicker {
+
+    background: #111 !important;
+
+    border:
+    1px solid rgba(255,255,255,.08) !important;
+
+    border-radius: 16px !important;
+
+    overflow: hidden;
+
+    color: white !important;
+}
+
+.react-datepicker__header {
+
+    background: #161616 !important;
+
+    border-bottom:
+    1px solid rgba(255,255,255,.08) !important;
+}
+
+.react-datepicker__current-month,
+.react-datepicker-time__header,
+.react-datepicker-year-header {
+
+    color: white !important;
+}
+
+.react-datepicker__day-name {
+
+    color: #bdbdbd !important;
+}
+
+.react-datepicker__day {
+
+    color: white !important;
+}
+
+.react-datepicker__day:hover {
+
+    background:
+    rgba(255,75,75,.25) !important;
+
+    border-radius: 8px;
+}
+
+.react-datepicker__day--selected {
+
+    background:
+    #ff4b4b !important;
+
+    border-radius: 8px !important;
+}
+
+.react-datepicker__day--keyboard-selected {
+
+    background:
+    rgba(255,75,75,.35) !important;
+}
+
+.react-datepicker__navigation-icon::before {
+
+    border-color: white !important;
+}
+.react-datepicker-wrapper {
+    width: 100%;
+}
+
+.react-datepicker__input-container {
+    width: 100%;
+}
+
+.custom-datepicker {
+    width: 100%;
+    box-sizing: border-box;
+}
+.contact-item a {
+
+    color: inherit;
+
+    text-decoration: none;
+
+    transition: .3s ease;
+}
+
+.contact-item a:hover {
+    transform: scale(1.04);
+    color: var(--primary);
+}

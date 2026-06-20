@@ -1,0 +1,178 @@
+.performance-section {
+
+    padding: 70px 6%;
+    scroll-margin-top: 100px;
+    background:
+    linear-gradient(
+        180deg,
+        #0d0d0d,
+        #050505
+    );
+}
+
+.performance-header {
+
+    text-align: center;
+
+    max-width: 800px;
+
+    margin: auto;
+}
+
+.performance-header span {
+
+    color: var(--primary);
+
+    letter-spacing: 4px;
+
+    font-size: .85rem;
+
+    font-weight: 700;
+}
+
+.performance-header h2 {
+
+    margin-top: 18px;
+
+    font-size: 3.5rem;
+
+    line-height: 1.1;
+}
+
+.performance-header p {
+
+    margin-top: 22px;
+
+    color: #bcbcbc;
+
+    line-height: 1.8;
+}
+
+.performance-container {
+
+    margin-top: 90px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 90px;
+}
+
+.performance-row {
+
+    display: grid;
+
+    grid-template-columns:
+        1.2fr 1fr;
+
+    gap: 70px;
+
+    align-items: center;
+}
+
+.performance-row.reverse {
+
+    grid-template-columns:
+        1fr 1.2fr;
+}
+
+.performance-row.reverse .performance-image {
+
+    order: 2;
+}
+
+.performance-row.reverse .performance-content {
+
+    order: 1;
+}
+
+.performance-image {
+
+    overflow: hidden;
+
+    border-radius: 30px;
+
+    position: relative;
+}
+
+.performance-image img {
+
+    width: 100%;
+
+    height: 500px;
+
+    object-fit: cover;
+
+    transition: .7s ease;
+}
+
+.performance-image:hover img {
+
+    transform: scale(1.08);
+}
+
+.performance-image::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.1),
+        rgba(0,0,0,.35)
+    );
+}
+
+.performance-content h3 {
+
+    font-size: 2.4rem;
+
+    margin-bottom: 25px;
+
+    line-height: 1.2;
+}
+
+.performance-content p {
+
+    color: #c5c5c5;
+
+    font-size: 1.05rem;
+
+    line-height: 1.9;
+}
+
+@media(max-width:950px){
+
+    .performance-row,
+    .performance-row.reverse {
+
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+    }
+
+    .performance-row.reverse .performance-image,
+    .performance-row.reverse .performance-content {
+
+        order: unset;
+    }
+
+    .performance-header h2 {
+
+        font-size: 2.3rem;
+    }
+
+    .performance-image img {
+
+        height: 300px;
+    }
+
+    .performance-content h3 {
+
+        font-size: 1.8rem;
+    }
+}

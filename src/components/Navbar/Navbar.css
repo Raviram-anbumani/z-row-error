@@ -1,0 +1,240 @@
+.navbar {
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 18px 6%;
+
+    z-index: 1000;
+
+    transition:
+        background .4s ease,
+        backdrop-filter .4s ease;
+}
+
+.navbar-scrolled {
+
+    background:
+        rgba(6,6,6,.75);
+
+    backdrop-filter:
+        blur(18px);
+
+    border-bottom:
+        1px solid rgba(255,255,255,.06);
+}
+
+.navbar-logo img {
+
+    height: 78px;
+
+    transition: .3s;
+}
+
+.navbar-logo img:hover {
+
+    transform: scale(1.03);
+}
+
+.navbar-links {
+
+    display: flex;
+
+    gap: 40px;
+}
+
+.navbar-links a {
+
+    position: relative;
+
+    font-size: 15px;
+
+    color: white;
+
+    transition: .3s;
+}
+
+.navbar-links a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -8px;
+
+    width: 0;
+
+    height: 2px;
+
+    background:
+        var(--primary);
+
+    transition: .3s;
+}
+
+.navbar-links a:hover {
+
+    color:
+        var(--primary);
+}
+
+.navbar-links a:hover::after {
+
+    width: 100%;
+}
+
+.whatsapp-button {
+
+    padding: 14px 30px;
+
+    border-radius: 999px;
+
+    font-weight: 600;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff3b3b,
+            #ff6868
+        );
+
+    box-shadow:
+        0 10px 30px rgba(255,59,59,.25);
+
+    transition: .3s;
+}
+
+.whatsapp-button:hover {
+
+    transform:
+        translateY(-3px);
+}
+
+.menu-toggle {
+
+    display: none;
+
+    background: transparent;
+
+    border: none;
+
+    color: white;
+
+    font-size: 1.5rem;
+
+    cursor: pointer;
+}
+
+.mobile-menu {
+
+    position: fixed;
+
+    top: 0;
+    right: -100%;
+
+    width: 300px;
+    height: 100vh;
+
+    background:
+        rgba(5,5,5,.95);
+
+    backdrop-filter:
+        blur(20px);
+
+    display: flex;
+
+    flex-direction: column;
+
+    padding: 100px 35px;
+
+    gap: 25px;
+
+    z-index: 1200;
+
+    transition: .4s ease;
+}
+
+.mobile-menu.active {
+
+    right: 0;
+}
+
+.mobile-menu a {
+
+    font-size: 1.1rem;
+
+    color: white;
+}
+
+.close-menu {
+
+    position: absolute;
+
+    top: 30px;
+    right: 30px;
+
+    background: none;
+
+    border: none;
+
+    color: white;
+
+    font-size: 1.5rem;
+
+    cursor: pointer;
+}
+
+.mobile-book-btn {
+
+    margin-top: 35px;
+
+    text-align: center;
+
+    padding: 14px;
+
+    border-radius: 999px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff3b3b,
+            #ff6868
+        );
+}
+
+@media(max-width:950px){
+
+    .navbar-links{
+        display:none;
+    }
+
+    .navbar-actions{
+        display:none;
+    }
+
+    .menu-toggle{
+        display:block;
+    }
+
+    .navbar-logo img{
+        height:60px;
+    }
+}
+
+.active-link {
+
+    color: var(--primary) !important;
+}
+
+.active-link::after {
+
+    width: 100% !important;
+}
